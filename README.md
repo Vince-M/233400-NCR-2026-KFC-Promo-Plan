@@ -1,0 +1,1 @@
+# 233400-NCR-2026-KFC-Promo-Plan
